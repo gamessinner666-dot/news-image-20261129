@@ -1,8 +1,8 @@
 # The World in One Day — Sunday 29 November 2026 (`news-image-20261129`)
 
-[![make.fun competition](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
-[![make.fun rank](https://make.fun/badge/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
-[![make.fun reward](https://make.fun/badge/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/gamessinner666-dot/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/gamessinner666-dot/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A single `1024×1024` Archival Ligne-Claire editorial broadsheet summarizing the world's news of **Sunday, 29 November 2026 (00:00–23:59 UTC)** for the [make.fun `news-image-20261129` bounty](https://make.fun/bounty/news-image-20261129).
 
